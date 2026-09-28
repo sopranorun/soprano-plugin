@@ -105,7 +105,12 @@ is heavy; it happens on a yes.
    **Assumptions & dependencies** in the customer's own words. Answers marked
    as written BY THE STUDIO are weaker evidence; say so in the assumption
    line. Cross-check the accepted proposal: a scope line that outgrows what
-   was quoted is unpriced work — name the drift in the PR body. What nobody
+   was quoted is unpriced work — name the drift in the PR body.
+   **Deliverables and Out of scope are read by the CUSTOMER** — the portal
+   shows those two sections for their approval. Write them in the
+   customer's words: never the studio's bookkeeping (round A/B, "Tur",
+   run, stamp, issue numbers). "You asked for this on 24 September" is a
+   sentence the customer can read; "Tur B" is not. What nobody
    settled goes to **Open questions**, one line each, phrased so it can be
    asked.
 3. Commit once (`docs: draft SCOPE`), push, and open the pull request AS A
