@@ -1,6 +1,6 @@
 {
   "name": "soprano",
-  "description": "Soprano's own plugin for Claude Code — the studio OS at the bench.",
+  "description": "Soprano's own plugin for Claude Code: the studio's work, roles and records, right where the code gets written.",
   "owner": {
     "name": "Soprano",
     "url": "https://app.soprano.run"
@@ -9,7 +9,7 @@
     {
       "name": "soprano",
       "source": "./",
-      "description": "Soprano studio OS inside your Claude Code: pull work, carry roles, record through MCP. Gates and trails stay in the cloud.",
+      "description": "Soprano inside your Claude Code: pull work, carry roles, record through MCP. Gates and trails stay in the cloud.",
       "category": "productivity",
       "keywords": [
         "soprano",
